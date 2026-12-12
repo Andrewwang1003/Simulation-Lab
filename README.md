@@ -1,5 +1,7 @@
 # Simulation Lab
 
+**Live site:** https://simulation-lab-seven.vercel.app
+
 Some ideas in engineering and physics are much easier to understand once you can poke at
 them. Simulation Lab is a collection of small, interactive simulations that run right in
 your browser. For each one, the home page first explains what the project is and how it
@@ -12,7 +14,7 @@ There's nothing to sign up for and nothing to install. Open the site and start p
 > [PID_sim](https://github.com/Andrewwang1003/Simulator) is the full version of the PID
 > arm, with accounts, Google sign-in and saved runs backed by a database. This repo keeps
 > the simulations and drops all of that, so it's a simple static site that's easy to host
-> and share.
+> and share. The full version is live at https://simulator-ten-lake.vercel.app
 
 ## The simulations
 
